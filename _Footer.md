@@ -1,1 +1,1 @@
-Weekly Discussion Points
+[Weekly Discussion Points](https://github.com/KCMachineLearning-AI-Group/KSU-Malaria-Research/wiki/Meeting-Notes---June-23-2018)
